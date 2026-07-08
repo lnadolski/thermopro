@@ -29,7 +29,7 @@ FIELDS = ["timestamp", "device", "label", "temp_c", "humidity_pct", "battery_pct
 # une sonde inconnue est affichée avec son ID brut.
 LABELS = {
     "C405": "bureau",
-    "EE25": "pièce EE25",
+    "EE25": "extérieur",
     "ACE1": "frigo",
 }
 
