@@ -1,0 +1,4 @@
+venv/
+history.csv
+launchd.log
+__pycache__/
